@@ -1,0 +1,264 @@
+zone "." {
+	type slave;
+	file "slaves/root.zone";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "in-addr.arpa." {
+	type slave;
+	file "slaves/in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "arpa." {
+	type slave;
+	file "slaves/arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "root-servers.net." {
+	type slave;
+	file "slaves/root-servers.net";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "ipv4only.arpa." {
+	type slave;
+	file "slaves/ipv4only.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "ip6.arpa." {
+	type slave;
+	file "slaves/ip6.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "ip6-servers.arpa." {
+	type slave;
+	file "slaves/ip6-servers.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "mcast.net." {
+	type slave;
+	file "slaves/mcast.net";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "224.in-addr.arpa." {
+	type slave;
+	file "slaves/224.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "225.in-addr.arpa." {
+	type slave;
+	file "slaves/225.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "226.in-addr.arpa." {
+	type slave;
+	file "slaves/226.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "227.in-addr.arpa." {
+	type slave;
+	file "slaves/227.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "228.in-addr.arpa." {
+	type slave;
+	file "slaves/228.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "229.in-addr.arpa." {
+	type slave;
+	file "slaves/229.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "230.in-addr.arpa." {
+	type slave;
+	file "slaves/230.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "231.in-addr.arpa." {
+	type slave;
+	file "slaves/231.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "232.in-addr.arpa." {
+	type slave;
+	file "slaves/232.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "233.in-addr.arpa." {
+	type slave;
+	file "slaves/233.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "234.in-addr.arpa." {
+	type slave;
+	file "slaves/234.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "235.in-addr.arpa." {
+	type slave;
+	file "slaves/235.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "236.in-addr.arpa." {
+	type slave;
+	file "slaves/236.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "237.in-addr.arpa." {
+	type slave;
+	file "slaves/237.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "238.in-addr.arpa." {
+	type slave;
+	file "slaves/238.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};
+zone "239.in-addr.arpa." {
+	type slave;
+	file "slaves/239.in-addr.arpa";
+	notify no;
+	masters {
+		2620:0:2d0:202::132; # lax.xfr.dns.icann.org
+		2620:0:2830:202::132; # iad.xfr.dns.icann.org
+		192.0.32.132; # lax.xfr.dns.icann.org
+		192.0.47.132; # iad.xfr.dns.icann.org
+		};
+	};

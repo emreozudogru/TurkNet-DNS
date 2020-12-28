@@ -1,0 +1,12 @@
+$TTL 31536000
+@ IN SOA dns-g28.turk.net. dnsadmin.turk.net.(
+        2020010102
+        31536000
+        3600
+	604800
+	31536000)
+
+        IN NS dns-g28.turk.net.
+@	IN A 195.175.254.2
+www     IN A 195.175.254.2
+
