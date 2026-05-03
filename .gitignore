@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Linux temporary/editor files
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.tmp
